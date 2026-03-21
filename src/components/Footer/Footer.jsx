@@ -36,17 +36,16 @@ const Footer = () => {
               Car Rental
             </h1>
             <p className="text-sm">
-              Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet
-              consectetur adipisicing elit. Possimus, voluptate.{" "}
+              welcome to our website and enjouy your journey with us  and enjoy your jourmey thank you  and explore more with us get car with minimum price and get a chance to get a gift from is and to getmore enformation contac me to get a discount from me thank  you.{" "}
             </p>
             <br />
             <div className="flex items-center gap-3">
               <FaLocationArrow />
-              <p>Noida, Uttar Pradesh</p>
+              <p>Pune india</p>
             </div>
             <div className="flex items-center gap-3 mt-3">
               <FaMobileAlt />
-              <p>+91 123456789</p>
+              <p>+91 8329473660</p>
             </div>
             {/* Social Handle */}
             <div className="flex items-center gap-3 mt-6">

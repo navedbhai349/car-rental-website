@@ -35,8 +35,7 @@ const Testimonial = () => {
               What Our Clients Say About Us
             </p>
             <p data-aos="fade-up" className="text-center sm:px-44">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis iure consectetur tempora amet.
+              "Our customers love the ease and reliability of Effortless Car Rental. From smooth booking experiences to well-maintained cars and friendly support, they consistently share how stress-free and enjoyable their journeys have been with us."
             </p>
           </div>
 

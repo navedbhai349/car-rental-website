@@ -12,8 +12,7 @@ const Contact = () => {
                 Let's collaborate on your upcoming car rental venture
               </h1>
               <p className="text-gray-400">
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                Exercitationem necessitatibus quasi et vel,{" "}
+                and get chance to drive your dream car,{" "}
               </p>
             </div>
             <div className="sm:grid sm:place-items-center">

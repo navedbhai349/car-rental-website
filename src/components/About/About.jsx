@@ -22,12 +22,10 @@ const About = () => {
                 About us
               </h1>
               <p data-aos="fade-up" className="leading-8 tracking-wide">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                Aspernatur, magnam! Tenetur odio quo et maxime?
+                "At Effortless Car Rental, we are committed to providing you with a seamless and enjoyable car rental experience. Whether you're a local business looking to expand your reach or a solo traveler needing a reliable vehicle, we've got you covered."
               </p>
               <p data-aos="fade-up">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi,
-                tempora.
+                "With a team of dedicated professionals, we ensure that every aspect of your rental journey is smooth, transparent, and hassle-free. From the moment you book to the final return, we're here to make your experience as smooth and stress-free as possible."
               </p>
               <button data-aos="fade-up" className="button-outline">
                 Get Started
